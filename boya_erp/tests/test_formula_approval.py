@@ -38,19 +38,40 @@ def _make_bom(approved=0):
 	return bom
 
 
+TEST_USER = "formula.tester@example.com"
+
+
+def _make_test_user():
+	# Administrator always has every role, so role checks need an ordinary user.
+	if not frappe.db.exists("User", TEST_USER):
+		frappe.get_doc(
+			{"doctype": "User", "email": TEST_USER, "first_name": "Formula", "send_welcome_email": 0}
+		).insert(ignore_permissions=True)
+	user = frappe.get_doc("User", TEST_USER)
+	user.remove_roles(FORMULA_MANAGER_ROLE)
+	user.add_roles("Manufacturing Manager", "Stock User")
+	return user
+
+
 class TestFormulaApproval(FrappeTestCase):
 	def setUp(self):
 		frappe.set_user("Administrator")
-		user = frappe.get_doc("User", "Administrator")
-		user.remove_roles(FORMULA_MANAGER_ROLE)
+		_make_item("TEST-BASE-WHITE", "Semi-finished Paint")
+		_make_item("TEST-TIO2", "Pigment")
+		self.user = _make_test_user()
+
+	def tearDown(self):
+		frappe.set_user("Administrator")
 
 	def test_approval_needs_formula_manager_role(self):
+		frappe.set_user(TEST_USER)
 		self.assertRaises(frappe.ValidationError, _make_bom, approved=1)
 
 	def test_approval_records_who_and_when(self):
-		frappe.get_doc("User", "Administrator").add_roles(FORMULA_MANAGER_ROLE)
+		self.user.add_roles(FORMULA_MANAGER_ROLE)
+		frappe.set_user(TEST_USER)
 		bom = _make_bom(approved=1)
-		self.assertEqual(bom.formula_approved_by, "Administrator")
+		self.assertEqual(bom.formula_approved_by, TEST_USER)
 		self.assertIsNotNone(bom.formula_approved_on)
 		self.assertEqual(bom.items[0].paint_stage, "Grinding")
 
