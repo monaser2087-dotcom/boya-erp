@@ -1,6 +1,6 @@
 # Boya ERP
 
-Boya fabrikası için ERPNext (Frappe v15) üzerine kurulan özel uygulama.
+Boya fabrikası için ERPNext üzerine kurulan özel uygulama. Frappe/ERPNext sürüm 15 ve 16 ile test edildi (Frappe Cloud sitesi sürüm 16).
 
 - **Dil:** Arapça (sağdan sola) ve İngilizce aktif; Türkçe hazır, şimdilik kapalı
 - **Mevzuat:** Suriye (vergiler sistem içinden girilir, kod gerekmez)
@@ -22,19 +22,19 @@ ERPNext'in standart modülleri kullanılır; bu uygulama boyaya özel kısımlar
 
 | ERPNext modülü | Bu uygulamanın eklediği |
 |---|---|
-| Stok | Lot ve son kullanma takibi zorunlu, tehlikeli madde (UN no) alanları |
-| Üretim (BOM = formül) | Formül versiyonu, üretim aşaması, kazan kapasitesi |
+| Stok | Yoğunluk, tehlikeli madde, UN no, ADR sınıfı, SDS eki |
+| Üretim (BOM = formül) | Formül versiyonu ve onayı (onaysız formülle iş emri açılmaz), üretim aşaması, kazan kapasitesi |
 | Kalite | Boya kalite parametreleri (viskozite, yoğunluk, ΔE, parlaklık…), kalibrasyon kaydı |
 | Çevre (ISO 14001) | Atık kaydı |
-| İK (HRMS) | Makine yetkinliği, KKD zimmeti |
+| İK (HRMS) | Makine yetkinliği |
 
 ## Geliştirme ortamı
 
 ```bash
-bench init --frappe-branch version-15 frappe-bench
+bench init --frappe-branch version-16 frappe-bench
 cd frappe-bench
-bench get-app --branch version-15 erpnext
-bench get-app --branch version-15 hrms
-bench get-app https://github.com/monaser2087-dotcom/boya-erp
+bench get-app --branch version-16 https://github.com/frappe/erpnext
+bench get-app --branch version-16 https://github.com/frappe/hrms
+bench get-app https://github.com/monaser2087-dotcom/boya-erp --branch claude/boya-erp-initial
 bench new-site boya.local --install-app erpnext --install-app hrms --install-app boya_erp
 ```
