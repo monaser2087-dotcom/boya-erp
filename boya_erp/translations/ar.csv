@@ -1,0 +1,83 @@
+Boya ERP,نظام مصنع الدهانات
+Paint Details,تفاصيل الدهان
+Density (g/ml),الكثافة (غ/مل)
+Used to convert kg to litres.,تُستخدم لتحويل الكيلوغرام إلى لتر.
+Hazardous Material,مادة خطرة
+UN Number,رقم UN
+ADR Class,فئة ADR
+Safety Data Sheet (SDS),صحيفة بيانات السلامة (SDS)
+Formula,التركيبة
+Formula Version,إصدار التركيبة
+"For example v1, v2.","مثلاً v1، v2."
+Formula Approved,التركيبة معتمدة
+Approved By,اعتمدها
+Approved On,تاريخ الاعتماد
+Stage,المرحلة
+Premix,الخلط الأولي
+Grinding,الطحن
+Let-down,التخفيف
+Tinting,التلوين
+Filling,التعبئة
+Mixing Tank,خزان الخلط
+Tank Capacity,سعة الخزان
+Capacity UOM,وحدة السعة
+Qualified Machines,الآلات المؤهل عليها
+Tanks and machines this employee is trained to operate.,الخزانات والآلات التي تدرّب الموظف على تشغيلها.
+Paint Formula Manager,مدير التركيبات
+Paint Quality User,مستخدم الجودة
+Environment Officer,مسؤول البيئة
+Only users with the role {0} can approve a formula.,فقط المستخدمون الذين لديهم الدور {0} يمكنهم اعتماد التركيبة.
+Formula {0} is not approved. A work order can only use an approved formula.,التركيبة {0} غير معتمدة. أمر العمل يستخدم تركيبة معتمدة فقط.
+Waste Record,سجل النفايات
+ISO 14001 waste log,سجل النفايات حسب ISO 14001
+Waste Type,نوع النفايات
+Waste Solvent,مذيبات تالفة
+Paint Sludge,حمأة الدهان
+Contaminated Packaging,عبوات ملوثة
+Wash Water,مياه الغسيل
+Expired Material,مواد منتهية الصلاحية
+Hazardous Waste,نفايات خطرة
+Source,المصدر
+Disposal,التخلص
+Disposal Method,طريقة التخلص
+Licensed Disposal Company,شركة تخلص مرخّصة
+Recycling,إعادة التدوير
+Solvent Recovery,استرجاع المذيبات
+Returned to Supplier,إرجاع للمورد
+Disposal Company,شركة التخلص
+Disposal Date,تاريخ التخلص
+Disposal Document,وثيقة التخلص
+Quantity must be greater than zero.,يجب أن تكون الكمية أكبر من صفر.
+Disposal date cannot be before the record date.,لا يمكن أن يكون تاريخ التخلص قبل تاريخ السجل.
+Set the disposal method before submitting.,حدّد طريقة التخلص قبل الترحيل.
+Instrument Calibration,معايرة الأجهزة
+ISO 9001 measuring equipment calibration,معايرة أجهزة القياس حسب ISO 9001
+Instrument,الجهاز
+Instrument Code,رمز الجهاز
+"For example: viscometer, densitometer, gloss meter, spectrophotometer, scale","مثلاً: مقياس اللزوجة، مقياس الكثافة، مقياس اللمعان، مطياف الألوان، ميزان"
+Calibration Date,تاريخ المعايرة
+Interval (months),الفترة (أشهر)
+Next Due Date,تاريخ المعايرة القادمة
+Pass,ناجح
+Fail,راسب
+Calibrated By,معايَر بواسطة
+Calibration Certificate,شهادة المعايرة
+Calibration interval must be at least 1 month.,يجب ألا تقل فترة المعايرة عن شهر واحد.
+Raw Material,مواد خام
+Pigment,صبغة
+Resin,راتنج
+Solvent,مذيب
+Filler,مادة مالئة
+Additive,إضافات
+Packaging,مواد التعبئة
+Semi-finished Paint,دهان نصف مصنّع
+Finished Paint,دهان جاهز
+Decorative Paint,دهان منزلي
+Viscosity,اللزوجة
+Fineness of Grind,نعومة الطحن
+Colour Difference (Delta E),فرق اللون (Delta E)
+Gloss (60 degrees),اللمعان (60 درجة)
+Solids Content,نسبة المواد الصلبة
+Drying Time,زمن الجفاف
+Hiding Power,قوة التغطية
+Appearance,المظهر
